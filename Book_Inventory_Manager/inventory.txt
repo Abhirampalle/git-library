@@ -1,0 +1,37 @@
+Title|Author|ISBN|Price|Status
+
+Atomic Habits|James Clear|9780735211292|20.00|Available
+
+Deep Work|Cal Newport|9781455586691|25.00|Available
+
+Computer Networking:A Top-Down Approach |Kurose & Ross | 9780133594140 |65.00 |Available
+
+Artificial Intelligence: A Modern Approach | Russell & Norvig| 9780136042594 |75.00 |Available
+
+Operating System Concepts | Silberschatz| 9781118063330 |70.00 | Available
+
+Database System Concepts |Korth | 9780078022159 |60.00 |Available
+
+Clean Code | Robert C. Martin | 9780132350884 | 45.00 | Available
+
+Design Patterns | Erich Gamma| 9780201633610 |55.00 |Available
+
+Computer Architecture: A Quantitative Approach | Hennessy & Patterson | 9780123838728 | 85.00 |Available
+
+The Pragmatic Programmer |  Dave Thomas |9780135957059 | 42.00 | Available
+
+Python Crash Course | Eric Matthes | 9781593279288 | 39.00 | Available
+
+Structure and Interpretation of Computer Programs (SICP) |Abelson & Sussman | 9780262510875 | 48.00 | Available
+
+Data Structures and Algorithms in Python | Michael T. Goodrich | 9781118290279 | 62.00 | Available
+
+Computer Organization and Design | David A. Patterson | 9780124077263 | 80.00 | Available
+
+The C Programming Language | Kernighan & Ritchie | 9780131103627 | 40.00 | Available
+
+Warmth|Rithwik Singh|9780143469520|150|Available
+
+Be Alone|Sanjay|9781234537891|90|Unavailable
+
+
